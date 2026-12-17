@@ -1,7 +1,7 @@
 https://16fresh.cn/letters/index.html
 https://16fresh.cn/tags/index.html
-https://16fresh.cn/letters/diary/index.html
 https://16fresh.cn/letters/comment/index.html
+https://16fresh.cn/letters/diary/index.html
 https://16fresh.cn/letters/essays/index.html
 https://16fresh.cn/letters/guestbook/index.html
 https://16fresh.cn/letters/quotes/index.html
@@ -14,6 +14,7 @@ https://16fresh.cn/2025/12/01/hello-world/
 https://16fresh.cn/about/index.html
 https://16fresh.cn/articles/index.html
 https://16fresh.cn/categories/index.html
+https://16fresh.cn/2026/12/17/2026-12-17-%E4%B8%80%E5%91%A8%E5%B9%B4%E6%80%BB%E7%BB%93-78332d/
 https://16fresh.cn/
 https://16fresh.cn/tags/%E9%9A%8F%E7%AC%94/
 https://16fresh.cn/tags/%E5%B0%9D%E8%AF%95/
@@ -32,3 +33,4 @@ https://16fresh.cn/tags/%E9%A9%AC%E5%A4%AA%E6%95%88%E5%BA%94/
 https://16fresh.cn/categories/%E6%97%A5%E8%AE%B0/
 https://16fresh.cn/categories/%E8%B6%B3%E7%90%83/
 https://16fresh.cn/categories/%E8%AF%84%E8%AE%BA/
+https://16fresh.cn/categories/%E5%9B%9E%E5%BF%86/

@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>https://16fresh.cn/letters/diary/index.html</loc>
+    <loc>https://16fresh.cn/letters/comment/index.html</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://16fresh.cn/letters/comment/index.html</loc>
+    <loc>https://16fresh.cn/letters/diary/index.html</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -138,6 +138,15 @@
   
   <url>
     <loc>https://16fresh.cn/categories/index.html</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://16fresh.cn/2026/12/17/2026-12-17-%E4%B8%80%E5%91%A8%E5%B9%B4%E6%80%BB%E7%BB%93-78332d/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -270,6 +279,13 @@
   
   <url>
     <loc>https://16fresh.cn/categories/%E8%AF%84%E8%AE%BA/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://16fresh.cn/categories/%E5%9B%9E%E5%BF%86/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
